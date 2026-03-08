@@ -15,7 +15,7 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-
+            //teste
         btnCalcular = findViewById(R.id.buttonCalcular)
         editPeso = findViewById(R.id.edit_peso)
         editAltura = findViewById(R.id.edit_altura)
